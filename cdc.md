@@ -8,24 +8,25 @@ M. Mémorator passe beaucoup de temps à créer des fiches pour synthétiser ce 
 L’objectif du client à travers ce projet est d’organiser ses connaissances efficacement, d’optimiser la mémorisation, à l'image d'un carnet de révision numérique, mais intelligent et interactif, avec des rappels, des défis ou des badges pour le motiver.
 
 # 4. Intervenants
-* Le client est M. Durant.
+* Le client est M. Jean-Révise.
 * Le prestataire, EPHEC-TI, est représenté par Mme Van den Schrieck, coach de l’équipe 2T.
-5. Cible / Utilisateurs
+
+# 5. Cible / Utilisateurs
 Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, l'objectif principal est de le concevoir spécifiquement pour Jean-Révise Mémorator.
 
 # 6. Demandes fonctionnelles
 * L’utilisateur doit pouvoir créer ses propres fiches.
 * Chaque fiche doit pouvoir :
-    * être modifiée,
-    * contenir une image, du texte,
-    * être classée dans un thème particulier.
-* L'utilisateur doit recevoir des notifications de rappel.
-* L'utilisateur doit pouvoir voir ses statistiques/performances.
-* L'utilisateur doit débloquer des badges en fonction de ses performances.
+    * être modifiée
+    * contenir une image, du texte
+    * être classée dans un thème particulier
+* L'utilisateur doit recevoir des notifications de rappel
+* L'utilisateur doit pouvoir voir ses statistiques/performances
+* L'utilisateur doit débloquer des badges en fonction de ses performances
 * L'utilisateur doit pouvoir réviser de différentes manières :
-système recto-verso,
-chronométré,
-questions écrites.
+    * système recto-verso 
+    * chronométré
+    * questions écrites
 # 7. Contraintes
 Le client souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Il souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. Le client souhaite une application légère et performante, sans bugs ni lenteurs. Il souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. Le client souhaite qu’il n’y ait pas de mises à jour automatiques en ligne, préférant les installer manuellement.
 
