@@ -23,8 +23,10 @@ Le client souhaite que l’application fonctionne entièrement hors ligne, avec 
 Le client souhaite une interface simple et claire, avec des options de thèmes personnalisables (par exemple, "mode nuit/jour"). Il souhaite que l’ergonomie soit intuitive, avec un accès rapide à la création et la révision des cartes. Il souhaite une barre de progression visible pour suivre son avancement, et des éléments de gamification (badges, récompenses) pour motiver sans surcharger l’écran. Il souhaite que la navigation entre les cartes soit fluide, sans latence, pour garder le rythme de révision. Enfin, il souhaite que l’application reste personnalisable pour qu’il se sente à l’aise.
 
 # 9. Enveloppe budgétaire
+Le prestataire et le client se mettent d'accord sur un budget de 16 000 euros qui n’excédera pas ce quota. Le montant du développement reviendra à 160 euros/heure comptabilisant 100 heures de travail TVA comprise.
 
 # 10. Planification
+Le projet sera développé sur 2 mois tout en tenant le client à jour des avancements du programme à sa demande et au moins une fois par semaine le vendredi après-midi. Le projet sera continuellement développé durant chaque semaine
 
 # 11. Prototype / MVP
 Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision de cartes) tout en incluant les statistiques et la révision hors ligne. Cela me permettrait de donner mon avis et d’ajuster avant la version finale.
