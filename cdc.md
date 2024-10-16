@@ -8,7 +8,7 @@ L’objectif du client au travers de ce projet est d’organiser des connaissanc
 # 4.Itervenants
 
 # 5. Cible / Utilisateurs
-Le produit est destiné à l'usage de Jean-Révise Mémorator mais d'autres utilisateur intéréssé pourraietn lutiliser eux aussi. Mais le but premier est de le faire rien que pour Jean-Révise Mémorator
+Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, le but premier est de le concevoir spécifiquement pour Jean-Révise Mémorator.
 # 6. Demandes fonctionnelles
 
 # 7. Contraintes
