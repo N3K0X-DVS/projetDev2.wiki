@@ -21,3 +21,4 @@ Le client souhaite une interface simple et claire, avec des options de thèmes p
 # 10. Planification
 
 # 11. Prototype / MVP
+Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision de cartes) tout en incluant les statistiques et la révision hors ligne. Cela me permettrait de donner mon avis et d’ajuster avant la version finale.
