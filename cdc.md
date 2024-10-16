@@ -29,4 +29,4 @@ Le prestataire et le client se mettent d'accord sur un budget de 16 000 euros qu
 Le projet sera développé sur 2 mois tout en tenant le client à jour des avancements du programme à sa demande et au moins une fois par semaine le vendredi après-midi. Le projet sera continuellement développé durant chaque semaine
 
 # 11. Prototype / MVP
-Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision de cartes) tout en incluant les statistiques et la révision hors ligne. Cela me permettrait de donner mon avis et d’ajuster avant la version finale.
+Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision de cartes) tout en incluant les statistiques et la révision hors ligne.
