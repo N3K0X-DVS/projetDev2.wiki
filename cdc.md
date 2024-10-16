@@ -3,6 +3,7 @@ test
 # 2.Présentation du projet
 
 # 3.Objectif du client
+L’objectif du client au travers de ce projet est d’organiser des connaissances efficacement, d’optimiser la mémorisation comme un carnet de révision numérique, mais intelligent et interactif​.
 
 # 4.Itervenants
 
