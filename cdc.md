@@ -15,6 +15,18 @@ L’objectif du client au travers de ce projet est d’organiser des connaissanc
 Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, le but premier est de le concevoir spécifiquement pour Jean-Révise Mémorator.
 
 # 6. Demandes fonctionnelles
+* L’utilisatrice doit pouvoir créer ses propres fiches.
+* Chaque fiches doit pouvoir:
+	* être modifié
+	* contenir une image, du texte 
+	* être classée dans un thême particulier
+* l'utilisateur doit recevoir des notification de rappel 
+* l'utilisateur doit pouvoir voir ses statistiques/performances
+* l'utilisateur doit débloquer des badges en fonction de ses performances
+* l'utilisateur doit pouvoir réviser de différentes manières:
+	* système recto-verso
+	* chronométré
+	* question écrites
 
 # 7. Contraintes
 Le client souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Il souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. Le client souhaite une application légère et performante, sans bugs ni lenteurs. Il souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. Le client souhaite qu’il n’y ait pas de mises à jour en ligne automatiques, préférant les installer manuellement.
