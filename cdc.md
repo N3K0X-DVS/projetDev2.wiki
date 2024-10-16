@@ -6,7 +6,8 @@ test
 L’objectif du client au travers de ce projet est d’organiser des connaissances efficacement, d’optimiser la mémorisation comme un carnet de révision numérique, mais intelligent et interactif​.
 
 # 4.Itervenants
-
+* Le client est M. Durant.
+* Le prestataire, EPHEC-TI, est représenté par Mme Van den Schrieck, coach de l’équipe 2T.
 # 5. Cible / Utilisateurs
 Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, le but premier est de le concevoir spécifiquement pour Jean-Révise Mémorator.
 # 6. Demandes fonctionnelles
