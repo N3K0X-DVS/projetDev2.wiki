@@ -1,5 +1,5 @@
 # 1. Présentation du client
-M. Mémorator, un éternel étudiant, toujours curieux d'apprendre de nouvelles choses et d'utiliser des fiches de révision et qui cherche un outil sur ordinateur pour faciliter cette tâche, sans connexion internet, avec des éléments ludiques.
+M. Mémorator, un éternel étudiant, toujours curieux d'apprendre de nouvelles choses et d'utiliser des fiches de révision. Il recherche un outil sur ordinateur pour faciliter cette tâche, sans connexion internet, avec des éléments ludiques.
 # 2.Présentation du projet
 M. Mémorator passe beaucoup de temps à créer des fiches pour synthétiser ce qu'il apprends, mais parfois, c'est un peu fastidieux de tout gérer à la main. C'est pourquoi il veut un programme sur son ordinateur qui l'aiderait à gérer ça. Un truc sans internet, où il pourrais facilement créer des fiches, les personnaliser avec des images, Il aimerais aussi qu'il lui rappelle quand il dois réviser certaines fiches et  lui donner des petits défis ou des badges pour le motiver. Un peu comme un jeu, mais pour apprendre.
 # 3.Objectif du client
