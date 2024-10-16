@@ -15,7 +15,7 @@ Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres uti
 # 7. Contraintes
 Le client souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Il souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. Le client souhaite une application légère et performante, sans bugs ni lenteurs. Il souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. Le client souhaite qu’il n’y ait pas de mises à jour en ligne automatiques, préférant les installer manuellement.
 # 8. Charte graphique / ergonomie
-
+Le client souhaite une interface simple et claire, avec des options de thèmes personnalisables (par exemple, "mode nuit/jour"). Il souhaite que l’ergonomie soit intuitive, avec un accès rapide à la création et la révision des cartes. Il souhaite une barre de progression visible pour suivre son avancement, et des éléments de gamification (badges, récompenses) pour motiver sans surcharger l’écran. Il souhaite que la navigation entre les cartes soit fluide, sans latence, pour garder le rythme de révision. Enfin, il souhaite que l’application reste personnalisable pour qu’il se sente à l’aise.
 # 9. Enveloppe budgétaire
 
 # 10. Planification
