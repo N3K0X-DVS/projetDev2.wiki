@@ -1,5 +1,5 @@
 # 1. Présentation du client
-test
+M. Mémorator, un éternel étudiant, toujours curieux d'apprendre de nouvelles choses et d'utiliser des fiches de révision et qui cherche un outil sur ordinateur pour faciliter cette tâche, sans connexion internet, avec des éléments ludiques.
 # 2.Présentation du projet
 
 # 3.Objectif du client
