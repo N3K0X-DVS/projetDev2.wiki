@@ -9,7 +9,7 @@ L’objectif du client à travers ce projet est d’organiser ses connaissances 
 
 # 4. Intervenants
 * Le client est M. Jean-Révise.
-* Le prestataire, EPHEC-TI, est représenté par Mme Van den Schrieck, coach de l’équipe 2T.
+* Le prestataire, EPHEC-TI, est représenté par Brico Nathan, Devis Xavier et Vandermeulen Yann représentants l'équipe 2TI.
 
 # 5. Cible / Utilisateurs
 Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, l'objectif principal est de le concevoir spécifiquement pour Jean-Révise Mémorator.
