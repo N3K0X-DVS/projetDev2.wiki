@@ -13,7 +13,7 @@ Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres uti
 # 6. Demandes fonctionnelles
 
 # 7. Contraintes
-
+La cliente souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Elle souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. La cliente souhaite une application légère et performante, sans bugs ni lenteurs. Elle souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. La cliente souhaite qu’il n’y ait pas de mises à jour en ligne automatiques, préférant les installer manuellement.
 # 8. Charte graphique / ergonomie
 
 # 9. Enveloppe budgétaire
