@@ -1,44 +1,42 @@
 # 1. Présentation du client
 M. Mémorator, un éternel étudiant, toujours curieux d'apprendre de nouvelles choses et d'utiliser des fiches de révision. Il recherche un outil sur ordinateur pour faciliter cette tâche, sans connexion internet, avec des éléments ludiques.
 
-# 2.Présentation du projet
-M. Mémorator passe beaucoup de temps à créer des fiches pour synthétiser ce qu'il apprends, mais parfois, c'est un peu fastidieux de tout gérer à la main. C'est pourquoi il veut un programme sur son ordinateur qui l'aiderait à gérer ça. Un truc sans internet, où il pourrais facilement créer des fiches, les personnaliser avec des images, Il aimerais aussi qu'il lui rappelle quand il dois réviser certaines fiches et  lui donner des petits défis ou des badges pour le motiver. Un peu comme un jeu, mais pour apprendre.
+# 2. Présentation du projet
+M. Mémorator passe beaucoup de temps à créer des fiches pour synthétiser ce qu'il apprend, mais parfois, c'est un peu fastidieux de tout gérer à la main. C'est pourquoi il veut un programme sur son ordinateur qui l'aiderait à gérer cela. Un outil sans internet, où il pourrait facilement créer des fiches, les personnaliser avec des images. Il aimerait aussi qu'il lui rappelle quand il doit réviser certaines fiches et lui propose des petits défis ou des badges pour le motiver. Un peu comme un jeu, mais pour apprendre.
 
-# 3.Objectif du client
-L’objectif du client au travers de ce projet est d’organiser des connaissances efficacement, d’optimiser la mémorisation comme un carnet de révision numérique, mais intelligent et interactif​ avec des rappel, des défis ou badge pour le motiver.
+# 3. Objectif du client
+L’objectif du client à travers ce projet est d’organiser ses connaissances efficacement, d’optimiser la mémorisation, à l'image d'un carnet de révision numérique, mais intelligent et interactif, avec des rappels, des défis ou des badges pour le motiver.
 
-# 4.Itervenants
+# 4. Intervenants
 * Le client est M. Durant.
 * Le prestataire, EPHEC-TI, est représenté par Mme Van den Schrieck, coach de l’équipe 2T.
-
-# 5. Cible / Utilisateurs
-Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, le but premier est de le concevoir spécifiquement pour Jean-Révise Mémorator.
+5. Cible / Utilisateurs
+Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres utilisateurs intéressés pourraient également l'utiliser. Cependant, l'objectif principal est de le concevoir spécifiquement pour Jean-Révise Mémorator.
 
 # 6. Demandes fonctionnelles
-* L’utilisatrice doit pouvoir créer ses propres fiches.
-* Chaque fiches doit pouvoir:
-	* être modifié
-	* contenir une image, du texte 
-	* être classée dans un thême particulier
-* l'utilisateur doit recevoir des notification de rappel 
-* l'utilisateur doit pouvoir voir ses statistiques/performances
-* l'utilisateur doit débloquer des badges en fonction de ses performances
-* l'utilisateur doit pouvoir réviser de différentes manières:
-	* système recto-verso
-	* chronométré
-	* question écrites
-
+* L’utilisateur doit pouvoir créer ses propres fiches.
+* Chaque fiche doit pouvoir :
+    * être modifiée,
+    * contenir une image, du texte,
+    * être classée dans un thème particulier.
+* L'utilisateur doit recevoir des notifications de rappel.
+* L'utilisateur doit pouvoir voir ses statistiques/performances.
+* L'utilisateur doit débloquer des badges en fonction de ses performances.
+* L'utilisateur doit pouvoir réviser de différentes manières :
+système recto-verso,
+chronométré,
+questions écrites.
 # 7. Contraintes
-Le client souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Il souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. Le client souhaite une application légère et performante, sans bugs ni lenteurs. Il souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. Le client souhaite qu’il n’y ait pas de mises à jour en ligne automatiques, préférant les installer manuellement.
+Le client souhaite que l’application fonctionne entièrement hors ligne, avec un stockage local de toutes les données. Il souhaite que l’application soit dédiée uniquement à un ordinateur (Windows, MacOS, Linux), sans version mobile ou web. Le client souhaite une application légère et performante, sans bugs ni lenteurs. Il souhaite une installation simplifiée, avec un exécutable pour Windows ou un package pour Mac/Linux, facile à installer. Le client souhaite qu’il n’y ait pas de mises à jour automatiques en ligne, préférant les installer manuellement.
 
 # 8. Charte graphique / ergonomie
-Le client souhaite une interface simple et claire, avec des options de thèmes personnalisables (par exemple, "mode nuit/jour"). Il souhaite que l’ergonomie soit intuitive, avec un accès rapide à la création et la révision des cartes. Il souhaite une barre de progression visible pour suivre son avancement, et des éléments de gamification (badges, récompenses) pour motiver sans surcharger l’écran. Il souhaite que la navigation entre les cartes soit fluide, sans latence, pour garder le rythme de révision. Enfin, il souhaite que l’application reste personnalisable pour qu’il se sente à l’aise.
+Le client souhaite une interface simple et claire, avec des options de thèmes personnalisables (par exemple, "mode nuit/jour"). Il souhaite que l’ergonomie soit intuitive, avec un accès rapide à la création et la révision des fiches. Il souhaite une barre de progression visible pour suivre son avancement, et des éléments de gamification (badges, récompenses) pour le motiver sans surcharger l’écran. Il souhaite que la navigation entre les fiches soit fluide, sans latence, pour garder le rythme de révision. Enfin, il souhaite que l’application reste personnalisable pour qu’il se sente à l’aise.
 
 # 9. Enveloppe budgétaire
-Le prestataire et le client se mettent d'accord sur un budget de 16 000 euros qui n’excédera pas ce quota. Le montant du développement reviendra à 160 euros/heure comptabilisant 100 heures de travail TVA comprise.
+Le prestataire et le client se mettent d'accord sur un budget de 16 000 euros qui n’excédera pas ce montant. Le coût du développement est fixé à 160 euros/heure, comptabilisant 100 heures de travail, TVA comprise.
 
 # 10. Planification
-Le projet sera développé sur 2 mois tout en tenant le client à jour des avancements du programme à sa demande et au moins une fois par semaine le vendredi après-midi. Le projet sera continuellement développé durant chaque semaine
+Le projet sera développé sur 2 mois, tout en tenant le client informé des avancements du programme à sa demande et au moins une fois par semaine, le vendredi après-midi. Le projet sera continuellement développé durant chaque semaine.
 
 # 11. Prototype / MVP
-Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision de cartes) tout en incluant les statistiques et la révision hors ligne.
+Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision des fiches), tout en incluant les statistiques et la révision hors ligne.
