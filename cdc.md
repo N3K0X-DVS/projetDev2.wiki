@@ -19,11 +19,11 @@ Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres uti
 * Chaque fiche doit pouvoir :
     * être modifiée
     * contenir une image, du texte
-    * être classée dans un thème particulier
+* L'utilisateur doit pouvoir revoir un certain groupe de flashcards selon un thème défini
 * L'utilisateur doit pouvoir voir ses statistiques/performances
 * L'utilisateur doit débloquer des badges en fonction de ses performances
 * L'utilisateur doit pouvoir réviser de différentes manières :
-    * système recto-verso 
+    * système recto-verso
     * chronométré
     * questions écrites
 # 7. Contraintes
