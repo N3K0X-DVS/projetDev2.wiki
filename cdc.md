@@ -20,7 +20,6 @@ Le produit est destiné à l'usage de Jean-Révise Mémorator, mais d'autres uti
     * être modifiée
     * contenir une image, du texte
     * être classée dans un thème particulier
-* L'utilisateur doit recevoir des notifications de rappel
 * L'utilisateur doit pouvoir voir ses statistiques/performances
 * L'utilisateur doit débloquer des badges en fonction de ses performances
 * L'utilisateur doit pouvoir réviser de différentes manières :
@@ -40,4 +39,4 @@ Le prestataire et le client se mettent d'accord sur un budget de 16 000 euros qu
 Le projet sera développé sur 2 mois, tout en tenant le client informé des avancements du programme à sa demande et au moins une fois par semaine, le vendredi après-midi. Le projet sera continuellement développé durant chaque semaine.
 
 # 11. Prototype / MVP
-Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision des fiches), tout en incluant les statistiques et la révision hors ligne.
+Le prototype/MVP permettrait de tester les fonctionnalités principales (création, révision des fiches), tout en incluant quelques statistiques et la révision hors ligne. Le système de cartes et listes de cartes connues et non connues sera réalisé. Les mots a connaitre seront écrits en console et l'utilisateur pourra répondre par oui ou par non si il ne connait pas la carte. Elle sera dès lors classée dans la bonne catégorie pour pouvoir les revoir.
