@@ -25,7 +25,6 @@ Cette classe gère l'ensemble du processus de révision en classant les cartes c
 
 ### Code des classes : 
 
-classDiagram
     class Carte {
         -texte: str
         -image: str
