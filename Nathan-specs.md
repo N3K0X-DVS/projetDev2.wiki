@@ -42,4 +42,4 @@ def unlock(self):
     PRE : L'instance de `Badge` doit avoir un nom et une description valides.
     POST : Affiche le message "Badge débloqué: <nom> - <description>" dans la console.
     """
-https://github.com/N3K0X-DVS/projetDev2/blob/main/nathan%20specs
+https://github.com/N3K0X-DVS/projetDev2/blob/main/nathan_specs.py
